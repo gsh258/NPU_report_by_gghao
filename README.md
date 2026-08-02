@@ -16,9 +16,9 @@
 
 以下是一些报告展示：
 
-![人工智能基础及其应用](img_README\accuracy.png)
+![人工智能基础及其应用](img_README/accuracy.png)
 
-![OTUS](img_README\OTSU.png)
+![OTUS](img_README/OTSU.png)
 
 ## ⚠️ 声明
 
